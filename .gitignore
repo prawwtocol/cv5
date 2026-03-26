@@ -1,0 +1,21 @@
+.DS_Store
+.venv/
+__pycache__/
+outputs/
+.cache/
+!models/lora/checkpoints/README.txt
+*.pt
+*.pth
+*.ckpt
+.worktrees/
+.cursor/
+third_party/
+
+# личные фото и подписи в raw (не коммитить)
+data/reference/raw/*
+data/reference/anchor.jpg
+data/reference/3_cropped/*
+!data/reference/raw/README.txt
+
+
+trash

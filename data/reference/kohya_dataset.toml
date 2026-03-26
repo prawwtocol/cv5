@@ -1,0 +1,13 @@
+# Плоский каталог image + .txt (см. data/reference/raw/).
+# DreamBooth-автоконфиг по train_data_dir требует подпапки вида 10_token — здесь явный subset.
+
+[[datasets]]
+resolution = 512
+batch_size = 1
+enable_bucket = true
+
+  [[datasets.subsets]]
+  # Путь относительно cwd при запуске из third_party/sd-scripts/
+  image_dir = "../../data/reference/raw"
+  caption_extension = ".txt"
+  num_repeats = 1
